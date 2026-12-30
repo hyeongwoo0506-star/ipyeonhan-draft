@@ -271,13 +271,13 @@ footer small{display:block;font-size:14px;color:#97a2b4;margin-top:12px}
 </section>
 </main>
 <footer><div class="in">
- <div><p class="logo">이편한종합관리</p><p>대표자, 사업자등록번호, 주소 입력 예정</p>
- <small>시안입니다. 전화번호는 임시 번호이며 사진은 실제 작업 현장이 아닌 Unsplash 예시 이미지입니다.</small></div>
+ <div><p class="logo">이편한종합관리</p><p>대표자 이용배 · 사업자등록번호 654-18-01868<br>대구광역시 달성군 옥포읍 돌미로 51</p>
+ <small>시안입니다. 사진 일부는 실제 작업 현장이 아닌 예시 이미지입니다.</small></div>
  <div class="m"><a href="#why">회사소개</a><a href="#con2">사업분야</a><a href="#con3">진행과정</a><a href="#con4">문의하기</a></div>
 </div></footer>
 <a class="bot" id="bot" data-call>전화 상담하기</a>
 <script>
-const TEL='010-0000-0000'; // 실제 번호로 교체
+const TEL='010-2605-6988';
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],clamp=(v,a=0,b=1)=>Math.min(b,Math.max(a,v));
 const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
 $$('[data-tel],[data-call]').forEach(a=>{a.href='tel:'+TEL.replace(/-/g,'');if('tel' in a.dataset)a.append(TEL)});$('[data-num]').textContent=TEL;
